@@ -103,7 +103,7 @@ Modelos de Linguagem Grandes geram respostas prevendo estatisticamente o próxim
 
 ## 6. Riscos e Mitigações
 
-| Risco (Categoria) | Funcionalidade Afada | Possível Impacto | Medida de Mitigação | Responsabilidade Humana Necessária |
+| Risco (Categoria) | Funcionalidade Afetada | Possível Impacto | Medida de Mitigação | Responsabilidade Humana Necessária |
 | :--- | :--- | :--- | :--- | :--- |
 | **Vazamento de Dados Pessoais e Credenciais (Legal / LGPD)** | Funcionalidade 1 | Exposição de nomes, CPFs, tokens ou IPs internos em logs de APIs externas | Aplicar filtro prévio de anonimização (Regex para CPF, e-mail, IP e senhas) antes de enviar ao LLM | Analista deve verificar se dados sensíveis foram mascarados e a gestão deve auditar contratos de privacidade da API |
 | **Classificação Incorreta em Incidentes Complexos (Operacional)** | Funcionalidade 1 | Roteamento para fila errada e atraso na resolução (como visto no CT-04) | Operar apenas como sugestão visual; exigir seleção confirmada pelo operador no sistema | Analista NOC/SOC revisa e valida as classificações antes de despachar o chamado |
