@@ -4,7 +4,7 @@
 **Curso / Trilha:** SOFTEX — Sistemas Agentes (2026)  
 **Repositório:** https://github.com/Carregosa/softex-p1-analise-viabilidade  
 **Memorando Técnico:** [MEMORANDO_TECNICO.md](./MEMORANDO_TECNICO.md)  
-**Vídeo de Apresentação:** [Assistir no YouTube (Não Listado)](https://youtu.be/SEU_LINK_AQUI)  
+**Vídeo de Apresentação:** [Assistir no YouTube (Não Listado)](https://youtu.be/kUM5ZO7Ecdw)  
 
 ---
 
